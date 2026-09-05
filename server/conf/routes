@@ -1,0 +1,37 @@
+# ============================================================================
+# Fulala platform — routes. Injected (compile-time-checked) route generator.
+# ============================================================================
+
+# Health / boot check
+GET     /health                         controllers.HealthController.index()
+
+# --- API (JSON) -------------------------------------------------------------
+# auth
+POST    /api/auth/login                  controllers.AuthController.login()
+POST    /api/auth/logout                 controllers.AuthController.logout()
+GET     /api/auth/me                     controllers.AuthController.me()
+# menu
+GET     /api/menu                        controllers.MenuController.index()
+GET     /api/menu/flat                   controllers.MenuController.flat()
+# qr
+POST    /api/qr/scan                     controllers.QrController.scan()
+GET     /api/qr/table                    controllers.QrController.table()
+GET     /api/qr/tables                   controllers.QrController.tables()
+# gallery
+GET     /api/gallery                      controllers.GalleryController.index()
+# tv signage
+GET     /api/tv/:slug                     controllers.TvController.screen(slug)
+# orders
+POST    /api/order                       controllers.OrderController.create()
+GET     /api/orders/:id                  controllers.OrderController.tracker(id)
+PATCH   /api/order/:id                   controllers.OrderController.advance(id)
+GET     /api/orders                      controllers.OrderController.list()
+
+# --- Static client bundle ---------------------------------------------------
+GET     /                               controllers.HomeController.index()
+GET     /assets/*file                   controllers.Assets.versioned(path = "/public", file: Asset)
+
+# --- Food images ------------------------------------------------------------
+# Nuxt serves public/food at /food (root-mounted); honor that contract so the
+# /food/<file> URLs stored in menu_items.imageUrl resolve without rewriting seed data.
+GET     /food/*file                     controllers.Assets.versioned(path = "/public/food", file: Asset)

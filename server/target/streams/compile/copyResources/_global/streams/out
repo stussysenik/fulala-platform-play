@@ -1,0 +1,3 @@
+[debug] Copy resource mappings: 
+[debug] 	(/data/fulala-platform-play/server/conf/routes,/data/fulala-platform-play/server/target/scala-3.3.4/classes/routes)
+[debug] 	(/data/fulala-platform-play/server/conf/application.conf,/data/fulala-platform-play/server/target/scala-3.3.4/classes/application.conf)

@@ -1,0 +1,25 @@
+[info] Fast optimizing /data/fulala-platform-play/client/target/scala-3.3.4/client-fastopt
+[debug] Linker: Compute reachability: 1084391 us
+[debug] Linker: Assemble LinkedClasses: 77867 us
+[debug] Linker: 1229002 us
+[debug] Optimizer: Batch mode: true
+[debug] Optimizer: Incremental part: 223116 us
+[debug] Optimizer: Elidable constructors: 9354 us
+[debug] Optimizer: Optimizing 11890 methods.
+[debug] Optimizer: Optimizer part: 2191618 us
+[debug] Optimizer: 2447587 us
+[debug] Refiner: Compute reachability: 356017 us
+[debug] Refiner: Assemble LinkedClasses: 40187 us
+[debug] Refiner: 399873 us
+[debug] Module Splitter: Calculate Dependency Info: 4529 us
+[debug] Module Splitter: Analyze Modules: 1758 us
+[debug] Module Splitter: Assemble Modules: 17297 us
+[debug] Module Splitter: 25470 us
+[debug] Emitter: Generate Classes: 2688364 us
+[debug] Emitter: Write trees: 78536 us
+[debug] Emitter: Class tree cache stats: reused: 0 -- invalidated: 1244
+[debug] Emitter: Method tree cache stats: reused: 0 -- invalidated: 6365
+[debug] Emitter: Pre prints: 8950
+[debug] Emitter: 2861896 us
+[debug] BasicBackend: Write result: 255214 us
+[debug] BasicBackend: total modules: 1; re-written: 1

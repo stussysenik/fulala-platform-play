@@ -1,0 +1,7 @@
+[error] -- [E006] Not Found Error: /data/fulala-platform-play/server/app/server/Repo.scala:451:94 
+[error] 451 |  case class DisplaySection(id: String, slug: String, sortOrder: Int, config: String) derives ReadWriter
+[error]     |                                                                                              ^^^^^^^^^^
+[error]     |                                            Not found: type ReadWriter
+[error]     |
+[error]     | longer explanation available when compiling with `-explain`
+[error] one error found

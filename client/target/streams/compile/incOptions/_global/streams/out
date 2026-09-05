@@ -1,0 +1,65 @@
+[debug] Created transactional ClassFileManager with tempDir = /data/fulala-platform-play/client/target/scala-3.3.4/classes.bak
+[debug] About to delete class files:
+[debug] 	NavItem$.class
+[debug] 	AdminNav$.class
+[debug] 	Pages$.class
+[debug] 	NavItem.class
+[debug] 	Layouts$.class
+[debug] 	Layouts.class
+[debug] 	NavSection.class
+[debug] 	NavSection$.class
+[debug] 	Pages.class
+[debug] 	AdminNav.class
+[debug] 	NavItem$.tasty
+[debug] 	AdminNav$.tasty
+[debug] 	Pages$.tasty
+[debug] 	NavItem.tasty
+[debug] 	Layouts$.tasty
+[debug] 	Layouts.tasty
+[debug] 	NavSection.tasty
+[debug] 	NavSection$.tasty
+[debug] 	Pages.tasty
+[debug] 	AdminNav.tasty
+[debug] We backup class files:
+[debug] 	NavItem$.class
+[debug] 	AdminNav$.class
+[debug] 	Pages$.class
+[debug] 	NavItem.class
+[debug] 	Layouts$.class
+[debug] 	Layouts.class
+[debug] 	NavSection.class
+[debug] 	NavSection$.class
+[debug] 	Pages.class
+[debug] 	AdminNav.class
+[debug] 	NavItem$.tasty
+[debug] 	AdminNav$.tasty
+[debug] 	Pages$.tasty
+[debug] 	NavItem.tasty
+[debug] 	Layouts$.tasty
+[debug] 	Layouts.tasty
+[debug] 	NavSection.tasty
+[debug] 	NavSection$.tasty
+[debug] 	Pages.tasty
+[debug] 	AdminNav.tasty
+[debug] Registering generated classes:
+[debug] 	NavItem$.class
+[debug] 	AdminNav$.class
+[debug] 	Pages$.class
+[debug] 	NavItem.class
+[debug] 	Layouts$.class
+[debug] 	Layouts.class
+[debug] 	NavSection.class
+[debug] 	NavSection$.class
+[debug] 	Pages.class
+[debug] 	AdminNav.class
+[debug] 	NavItem$.tasty
+[debug] 	AdminNav$.tasty
+[debug] 	Pages$.tasty
+[debug] 	NavItem.tasty
+[debug] 	Layouts$.tasty
+[debug] 	Layouts.tasty
+[debug] 	NavSection.tasty
+[debug] 	NavSection$.tasty
+[debug] 	Pages.tasty
+[debug] 	AdminNav.tasty
+[debug] Removing the temporary directory used for backing up class files: /data/fulala-platform-play/client/target/scala-3.3.4/classes.bak
